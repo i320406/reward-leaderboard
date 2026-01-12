@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: reward-leaderboard
+  autoconfigure:
+    exclude:
+      - org.springframework.boot.autoconfigure.data.redis.RedisAutoConfiguration
+      - org.springframework.boot.autoconfigure.data.redis.RedisRepositoriesAutoConfiguration
+
+leaderboard:
+  virtual-nodes: 100
+  redis-nodes:
+    - id: redis-0
+      host: redis-0
+      port: 6379
+    - id: redis-1
+      host: redis-1
+      port: 6379
+    - id: redis-2
+      host: redis-2
+      port: 6379
+    - id: redis-3
+      host: redis-3
+      port: 6379
